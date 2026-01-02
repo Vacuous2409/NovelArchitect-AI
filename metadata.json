@@ -1,0 +1,5 @@
+{
+  "name": "NovelArchitect AI",
+  "description": "3分割画面の小説執筆ワークスペース。左に世界観、中央に場面設定と修正チャット、右にGemini AIによる執筆結果を表示します。",
+  "requestFramePermissions": []
+}
